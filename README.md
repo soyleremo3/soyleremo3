@@ -1,4 +1,4 @@
-![MasterHead](https://yt3.googleusercontent.com/1cc3DDVxGGHjMZECVkyT3VFsa-zbGsiPn_8FrEEAf2M4gNZg_L1zfoSA3Z7TYmPN_UtTzQ8Agg=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
+![MasterHead](https://media.licdn.com/dms/image/v2/D4D16AQEQmSyVnrf7wA/profile-displaybackgroundimage-shrink_350_1400/B4DaAaNITjKQAU-/0/1787146044929?e=1798675200&v=beta&t=BQDjM3OSS2Qs5X8O9B_2-n6RmPTvvDunwDG_tGp-jfQ)
 
 <h1 align="center">Hi 👋, I'm Emrullah Söyler</h1>
 <h3 align="center">I'm Emrullah, a high school student in Istanbul, and one day I want to run my own tech company.
