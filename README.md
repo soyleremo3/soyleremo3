@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=soyleremo3" alt="soyleremo3" /></a> </p>
 
-- I’m currently working on [Uber Simulator](https://github.com/soyleremo3/Uber_Simulator)
+- I’m currently working on [Basketball APP](https://lnkd.in/p/dCrdQuQe)
 
 - I’m currently learning **Unity|C# and AI**
 
