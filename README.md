@@ -1,7 +1,15 @@
 ![MasterHead](https://yt3.googleusercontent.com/1cc3DDVxGGHjMZECVkyT3VFsa-zbGsiPn_8FrEEAf2M4gNZg_L1zfoSA3Z7TYmPN_UtTzQ8Agg=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
 
 <h1 align="center">Hi 👋, I'm Emrullah Söyler</h1>
-<h3 align="center">I'm focused on Unity and C#, building games while working toward a long-term goal of becoming a software engineer and game developer.</h3>
+<h3 align="center">I'm Emrullah, a high school student in Istanbul, and one day I want to run my own tech company.
+
+I wrote my first code in 2024, making small games in Unity. Since then I've built phone apps, Windows tools and AI agents for Kaggle competitions. Some worked on the first try. Others I rewrote from scratch more than once.
+
+The project I spend the most time on is a basketball app. I've played since 2019 and captained my team for five years, so I wanted a phone on the sideline to count my makes and misses for me. I labelled the training images myself and trained the model that finds the ball and the rim. It's in testing now.
+
+In summer 2026 I joined Exposure AI Academy and built the iOS members app for Exposure, a community of AI and startup founders in Türkiye.
+
+On FRC Team Sirius #9468 I wrote the robot's drive and autonomous code, and I was also its driver in competition. Our alliance finished third.</h3>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=soyleremo3" alt="soyleremo3" /></a> </p>
 
