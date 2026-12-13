@@ -7,7 +7,7 @@
 
 - I’m currently working on [Basketball APP](https://lnkd.in/p/dCrdQuQe)
 
-- I’m currently learning **Unity|C# and AI**
+- I’m currently learning **Programming Languages and AI**
 
 - My Website [https://emrullahsoylerpersonalwebsite.vercel.app/](https://emrullahsoylerpersonalwebsite.vercel.app/)
 
